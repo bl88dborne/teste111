@@ -1,1 +1,5 @@
-//aqui é o brazil!
+#include <stdio.h>
+
+int main(){
+printf("Hello World\n");
+}
